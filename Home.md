@@ -1,1 +1,1 @@
-[Main Wiki](https://github.com/ansibleguy76/ansibleforms.wiki.git)
+[Main Wiki](https://github.com/ansibleguy76/ansibleforms/wiki)
